@@ -1,0 +1,28 @@
+{
+  "name": "portmap",
+  "version": "0.1.0",
+  "description": "Map listening TCP ports to local repo workspaces, allocate collision-free ports, and terminate listeners",
+  "type": "module",
+  "bin": {
+    "portmap": "./bin/portmap.js"
+  },
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "ports",
+    "tcp",
+    "listeners",
+    "workspace",
+    "allocator",
+    "cli",
+    "windows"
+  ],
+  "license": "MIT"
+}
